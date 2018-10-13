@@ -1,7 +1,7 @@
-# [Home](https://github.com/RobbinBaauw/CSHub/wiki)
+## [Home](https://github.com/RobbinBaauw/CSHub/wiki)
 
 
-## Frontend
+### Frontend
 
 ## Backend
-* [Database](https://github.com/RobbinBaauw/CSHub/wiki/Database)
+[Database](https://github.com/RobbinBaauw/CSHub/wiki/Database)
