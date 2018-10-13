@@ -2,6 +2,7 @@
 
 
 ### Frontend
+...
 
-## Backend
+### Backend
 [Database](https://github.com/RobbinBaauw/CSHub/wiki/Database)
