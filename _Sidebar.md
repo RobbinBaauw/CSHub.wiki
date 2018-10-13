@@ -1,8 +1,8 @@
-## [Home](https://github.com/RobbinBaauw/CSHub/wiki)
+## Main
+[Home](https://github.com/RobbinBaauw/CSHub/wiki)
 
-
-### Frontend
+## Frontend
 ...
 
-### Backend
+## Backend
 [Database](https://github.com/RobbinBaauw/CSHub/wiki/Database)
