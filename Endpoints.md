@@ -1,3 +1,35 @@
+# Conversion table
+|old|new|new method|
+|------------------|-------------------------|------|
+| /login           | /login                  | post |
+| /createaccount   | /user                   | post |
+| /topicposts      | /topic/:hash            | get  |
+| /post            | /post/:hash             | get  |
+| /postcontent     | /post/:hash/content     | get  |
+| /topics          | /topics                 | get  |
+| /squashedits     | /post/:hash/squash      | put  |
+| /search          | /search                 | TBD  |
+| /submitpost      | /post                   | post |
+| /editpost        | /post/:hash             | put  |
+| /forceeditpost   | /post/:hash/forcesave   | put  |
+| /editcontent     | /post/:hash/editcontent | get  |
+| /submittopic     | /topic                  | post |
+| /allusers        | /user                   | get  |
+| /unverifiedposts | /post/unverified        | get  |
+| /wipposts        | /post/wip               | get  |
+
+| TBD                  |
+|----------------------|
+| /verifytoken         |
+| /verifyemail         |
+| /forgotpassword      |
+| /forgotpasswordemail |
+| /dashboard           |
+| /changepassword      |
+| /changeavatar        |
+| /postsettings        |
+| /profile             |
+
 # Topic Endpoints
 ## /topics - GET
 Endpoint to get a list of topics.
@@ -75,6 +107,17 @@ Gets the editcontent of a post
 * 200: With the editcontent
 * 404: If post does not exist (or is hidden for the user)
 
+## /post/:hash/squash - PUT
+Squashes given edits of the specific post
+
+### Returns
+* 200: If succesful
+
+## /post/:hash/forcesave
+Forcefully saves the given post
+
+### Returns
+* 200: If succesful
 
 # User
 ## /login - POST
