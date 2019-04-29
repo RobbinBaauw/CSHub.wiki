@@ -77,7 +77,7 @@ Performs the action on the given post
 * 500: Server error
 
 # Posts
-## /posts/:topichash - GET
+## /posts/topic/:topichash - GET
 Gets list of posts for specified topic
 
 ### Returns
